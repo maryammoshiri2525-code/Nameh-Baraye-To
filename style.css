@@ -1,0 +1,164 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff0f5, #f5eaff, #eaf4ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #493348;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255,255,255,0.94);
+    padding: 35px 25px;
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(120,70,110,0.12);
+}
+
+.heart {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 30px;
+    color: #c04478;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.name-input {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.name-input input,
+.link-input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #f0c7d9;
+    border-radius: 14px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    text-align: center;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.categories button,
+.main-button {
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 18px 10px;
+    border: none;
+    border-radius: 18px;
+    background: #fff0f5;
+    color: #a53c69;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.categories button:hover {
+    transform: translateY(-4px);
+    background: #fbd5e5;
+}
+
+.main-button {
+    width: 100%;
+    margin-top: 15px;
+    background: #c04478;
+    color: white;
+}
+
+.main-button:hover {
+    background: #a52e62;
+    transform: translateY(-2px);
+}
+
+.invite-box {
+    margin-top: 20px;
+    padding: 18px;
+    background: #fff3f8;
+    border-radius: 18px;
+}
+
+.link-input {
+    direction: ltr;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.answer-btn {
+    width: 100%;
+    padding: 17px 15px;
+    border: 2px solid #f4c6d9;
+    border-radius: 16px;
+    background: #fff4f8;
+    color: #a53c69;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.answer-btn:hover {
+    background: #fbd5e5;
+    transform: scale(1.02);
+}
+
+.restart {
+    margin-top: 25px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 15px;
+    background: #c04478;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 380px) {
+    .categories {
+        grid-template-columns: 1fr;
+    }
+}

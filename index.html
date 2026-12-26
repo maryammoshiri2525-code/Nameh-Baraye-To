@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f5">
+    <title>نامه‌ای برای تو ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <div class="heart">💌</div>
+
+    <h1>نامه‌ای برای تو</h1>
+    <p>یک بازی متفاوت برای آدم‌های خاص زندگی‌ات! ❤️</p>
+
+    <!-- بخش ورود و ثبت نام -->
+    <section id="auth-section">
+
+        <h2 id="auth-title">ورود به حساب کاربری</h2>
+
+        <form id="auth-form">
+
+            <div class="name-input">
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="آدرس ایمیل"
+                    autocomplete="email"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="رمز عبور (حداقل ۶ کاراکتر)"
+                    autocomplete="current-password"
+                    minlength="6"
+                    required
+                >
+
+            </div>
+
+            <button type="submit" class="main-button" id="auth-submit">
+                ورود
+            </button>
+
+        </form>
+
+        <p id="auth-message" role="status" aria-live="polite"></p>
+
+        <button type="button" class="restart" id="toggle-auth">
+            حساب کاربری ندارم؛ ثبت‌نام می‌کنم
+        </button>
+
+    </section>
+
+    <!-- صفحه سازنده بازی -->
+    <section id="creator-section" hidden>
+
+        <h2>ساخت بازی اختصاصی من ❤️</h2>
+
+        <div class="name-input">
+            <input
+                type="text"
+                id="senderName"
+                placeholder="اسم فرستنده"
+                maxlength="60"
+            >
+
+            <input
+                type="text"
+                id="receiverName"
+                placeholder="اسم مخاطب"
+                maxlength="60"
+            >
+        </div>
+
+        <h2>کدوم بازی رو انتخاب می‌کنی؟</h2>
+
+        <div class="categories">
+
+            <button type="button" data-category="love">
+                ❤️ عاشقانه
+            </button>
+
+            <button type="button" data-category="friend">
+                🤝 رفاقتی
+            </button>
+
+            <button type="button" data-category="family">
+                🏡 خانوادگی
+            </button>
+
+            <button type="button" data-category="fun">
+                😜 شیطنت‌آمیز
+            </button>
+
+            <button type="button" data-category="sorry">
+                🥺 آشتی‌کنون
+            </button>
+
+            <button type="button" data-category="missing">
+                💌 دلتنگی
+            </button>
+
+        </div>
+
+        <button type="button" class="restart" id="logout-button">
+            خروج از حساب کاربری
+        </button>
+
+    </section>
+
+    <!-- محتوای بازی و لینک اختصاصی -->
+    <section id="app-content" hidden></section>
+
+</main>
+
+<script type="module" src="/script.js"></script>
+
+</body>
+</html>
